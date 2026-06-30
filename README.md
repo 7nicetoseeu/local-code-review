@@ -25,11 +25,16 @@ OLLAMA_MODEL=ollama/qwen3:8b
 python main.py test_bad_code.py
 ```
 
+## 输出示例
+
+[example_output.md](example_output.md) — 分析 `test_bad_code.py` 的完整输出，包含 Flow 编排日志和最终 Markdown 审查报告。
+
 ## 项目结构
 
 ```
 ├── main.py                  # 入口
 ├── test_bad_code.py         # 测试用烂代码
+├── example_output.md        # 运行输出示例
 ├── .env.example             # 配置模板
 ├── config/
 │   ├── agents.yaml          # 3 个 Agent 角色定义
